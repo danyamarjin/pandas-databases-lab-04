@@ -1,0 +1,13 @@
+department,salary_group,employees,avg_days,avg_salary
+Finance,high,15352,2669.4,140069.69
+Finance,low,7720,2659.9,70090.74
+Finance,medium,15265,2672.3,99973.98
+HR,high,15522,2664.4,139865.23
+HR,low,7567,2662.3,69989.29
+HR,medium,15502,2678.2,99921.87
+IT,high,15232,2679.5,140041.89
+IT,low,7743,2672.3,69963.45
+IT,medium,15307,2671.4,99931.12
+Sales,high,15321,2673.2,139880.07
+Sales,low,7541,2673.3,69975.11
+Sales,medium,15407,2668.4,99938.36
